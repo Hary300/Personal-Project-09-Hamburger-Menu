@@ -5,27 +5,31 @@
 }
 
 /* nav menu */
-.menu-container .menu {
-  transition: 0.3s;
+.menu-container {
   transform: translateY(-200%);
+  transition: 0.3s;
 }
 
-.menu-container.open .menu {
+.menu-container.open {
+  transition: 0.3s;
   transform: translateY(0);
 }
 
 /* hamburger button */
 
-.menu-container .hamburger-button span {
+.hamburger-button span {
   transition: 0.3s;
 }
 
-.menu-container.open .hamburger-button span:nth-child(1) {
+.hamburger-button.open span:nth-child(1) {
+  transition: 0.3s;
   transform: translateY(16px) rotate(45deg);
 }
-.menu-container.open .hamburger-button span:nth-child(2) {
+.hamburger-button.open span:nth-child(2) {
+  transition: 0.3s;
   opacity: 0;
 }
-.menu-container.open .hamburger-button span:nth-child(3) {
+.hamburger-button.open span:nth-child(3) {
+  transition: 0.3s;
   transform: translateY(-16px) rotate(-45deg);
 }

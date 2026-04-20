@@ -6,18 +6,21 @@
     <title>Hamburger Menu</title>
     <link href="./src/output.css" rel="stylesheet" />
   </head>
-  <body class="bg-amber-400">
-    <header class="flex justify-between py-5 px-4">
-      <h1 class="text-3xl font-bold">Hello!</h1>
-      <div class="flex flex-col menu-container">
-        <button class="hamburger-button flex flex-col gap-2 self-end z-10">
-          <span class="line"></span>
-          <span class="line"></span>
-          <span class="line"></span>
-        </button>
-        <nav
-          class="menu bg-amber-200 py-5 p-2 fixed inset-x-0 top-0 text-2xl flex flex-col gap-2"
-        >
+  <body class="">
+    <header class="relative flex justify-between py-5 px-4">
+      <div class="bg-amber-400 absolute inset-0 z-5"></div>
+      <h1 class="relative z-10 text-3xl font-bold">Hello!</h1>
+
+      <button
+        class="relative hamburger-button flex flex-col gap-2 self-end z-10 cursor-pointer"
+      >
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+
+      <div class="bg-amber-300 menu-container absolute w-full top-full left-0">
+        <nav class="py-5 p-2 text-2xl flex flex-col gap-2">
           <p>Home</p>
           <p>Character</p>
           <p>About</p>
